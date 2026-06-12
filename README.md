@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there 👋, I'm Haniyeh
 
-<!--
-**Haniyeh-Molavi/Haniyeh-Molavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineer and PhD researcher with experience in back-end and full-stack development using .NET technologies. I enjoy building web applications, APIs, and data-driven solutions while continuously learning new technologies and best practices.
 
-Here are some ideas to get you started:
+My technical interests include back-end development with ASP.NET Core, full-stack development with React, software architecture, microservices, data engineering, and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, my research focuses on applying machine learning techniques to network traffic analysis and optimization. Through both industry and academic projects, I have gained experience working with C#, ASP.NET Core, SQL Server, React.js, Python, REST APIs, and distributed systems.
+
+### Technologies & Tools
+
+* C#, ASP.NET Core
+* React.js
+* SQL Server
+* REST APIs
+* Microservices
+* RabbitMQ
+* Python
+* Git & Docker
+* Machine Learning & Data Analysis
+
+### Current Goals
+
+* Growing as a Back-End and Full-Stack Developer
+* Building scalable and maintainable software solutions
+* Combining software engineering with AI and data-driven technologies
+
+I'm always open to learning, collaboration, and new opportunities in software development, data engineering, and AI.
