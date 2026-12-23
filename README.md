@@ -1,27 +1,36 @@
-# Hi there 👋, I'm Haniyeh
+# Hi there 👋, I'm Haniyeh, a Software Engineer | AI & Data Engineering
 
-I'm a Software Engineer and PhD researcher with experience in back-end and full-stack development using .NET technologies. I enjoy building web applications, APIs, and data-driven solutions while continuously learning new technologies and best practices.
+I'm a Software Engineer and PhD Researcher interested in building intelligent, data-driven software solutions by combining Software Engineering, Artificial Intelligence, and Data Engineering.
 
-My technical interests include back-end development with ASP.NET Core, full-stack development with React, software architecture, microservices, data engineering, and artificial intelligence.
+My work focuses on developing end-to-end applications that bring together back-end systems, modern front-end technologies, data pipelines, and AI models. I enjoy turning complex problems into practical, scalable, and maintainable solutions.
 
-Currently, my research focuses on applying machine learning techniques to network traffic analysis and optimization. Through both industry and academic projects, I have gained experience working with C#, ASP.NET Core, SQL Server, React.js, Python, REST APIs, and distributed systems.
+Currently, I'm particularly focused on:
+- **Artificial Intelligence & Machine Learning:** Developing and integrating AI models into real-world applications.
+- **Data Engineering:** Data processing, transformation, integration, and pipeline development.
+- **Back-End Development:** Building APIs, distributed systems, and scalable architectures with C# and ASP.NET Core.
+- **Full-Stack Development:** Creating modern web applications using React.js and .NET.
+- **Edge AI & Intelligent Systems:** Exploring lightweight AI models and privacy-preserving intelligent applications.
 
-### Technologies & Tools
+### 🛠️ Technologies & Tools
 
-* C#, ASP.NET Core
-* React.js
-* SQL Server
-* REST APIs
-* Microservices
-* RabbitMQ
-* Python
-* Git & Docker
-* Machine Learning & Data Analysis
+**Languages:** C#, Python, JavaScript, TypeScript, SQL
 
-### Current Goals
+**AI & Data:** Machine Learning, Deep Learning, PyTorch, TensorFlow, Pandas, NumPy, Data Processing
 
-* Growing as a Back-End and Full-Stack Developer
-* Building scalable and maintainable software solutions
-* Combining software engineering with AI and data-driven technologies
+**Back-End:** ASP.NET Core, REST APIs, Entity Framework Core
 
-I'm always open to learning, collaboration, and new opportunities in software development, data engineering, and AI.
+**Front-End:** React.js
+
+**Databases:** SQL Server, MongoDB
+
+**Architecture & Infrastructure:** Microservices, Distributed Systems, RabbitMQ, Docker, Git
+
+### 🔬 Research
+
+My research interests include Machine Learning, Network Analysis and Optimization, Edge AI, and resource-efficient intelligent systems.
+
+### 🎯 What I'm Working Towards
+
+Building intelligent applications that combine AI, data, and software engineering to solve real-world problems.
+
+I'm always open to collaboration, knowledge sharing, and interesting opportunities in AI, Data Engineering, and Software Development.
