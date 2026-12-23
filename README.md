@@ -19,7 +19,7 @@ Currently, I'm particularly focused on:
 
 **Back-End:** ASP.NET Core, REST APIs, Entity Framework Core
 
-**Front-End:** React.js
+**Front-End:** React.js, TypeScript, JavaScript, HTML/CSS
 
 **Databases:** SQL Server, MongoDB
 
